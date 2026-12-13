@@ -1,8 +1,5 @@
 # Arkhan-Reload-Aniimo
-Aniimo Menu
 This mod is a re-release of Arkhan Mod, it has been cleaned up, and several new features have been added.
-
-
 
 Game Support:
 Epic, Global Launcher, Steam
@@ -10,8 +7,8 @@ DX11 / DX12 SET Game WindowMode
 
 Feature
 
-SKINS
-- 1-27 The list goes up to 120, so it updates automatically whenever new sets are added
+SKINS 
+- The list goes up to 120, so it updates automatically whenever new sets are added
 
 PLAYER
 - Infinite Stamina
@@ -43,8 +40,8 @@ ESP
 - Custom Render Distance
 
 INTERCONNECTION
-- Blocked Hits 10% - 100% 100% = GodMode
-- AOE Damage 1-5 nearby destinations
+- Blocked Hits 10% - 100%   100% = GodMode 
+- AOE Damage 1-5 nearby destinations 
 - Multi Hit 1–5x, with a maximum of 6 hits—that’s a hard cap, anything beyond that is swallowed by the server.
 - Element State Buff
 
@@ -54,7 +51,7 @@ EGG HASTE
 - Remove Fog / Reveal Full Map
 - ESP for Eggs, Nests, Resources, Loot, Bags & More
 - Resource Quality Filters
-- NOCD Egg Dash
+- NOCD Egg Dash 
 
 AUTOFARM
 - Automatic Chest & Lumin Amber Farming
@@ -64,16 +61,16 @@ AUTOFARM
 - Mob Stun
 - Adjustable Range & Delays
 
-TELEPORT 
+TELEPORT  
 - to Scene
 
-HAIR 
+HAIR <- In the new Update
 - Hairstyles are gender-locked and are reset whenever a game session begins, this means that if you switch from a girl character to a boy character—or vice versa—you must restart the game.
 
 ACCESSORIES 
 - In the Accessories section, you have 4 more slots than are available in the game.
 
-GM
+GM 
 - GM Console
 
 AUTOQUEST
@@ -94,7 +91,7 @@ The overlay features a new AoB scan that automatically searches for new signatur
 
 New features are added from time to time, but I always test everything myself before any release—there’s no point in having to push fixes every couple of days.
 
-Menu open: Insert
+Menu open: Insert 
 .NET Framework 10 required
 
 "Do yourselves a favor and don't use it in PvP."
